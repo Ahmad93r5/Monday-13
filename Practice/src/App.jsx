@@ -1,4 +1,4 @@
-import "./App.css";
+// import "./App.css";
 import { BrowserRouter as Router ,Routes, Route } from "react-router-dom";
 
 import Navbar from "./component/Navbar";
@@ -13,6 +13,8 @@ import UserContext from "./UseContext/UserContext";
 import {cars , Books} from "./Pages/CarDetailPage/AllCarsDetails";
 //UseMEmo
 import { UseMemo } from "./Pages/UseMemo/UseMemo";
+//For Tailwind Practice
+import  Tailwind  from "./Tailwind/Tailwind";
 
 
 function App() {
@@ -25,7 +27,7 @@ function App() {
  
     <Router>
       <Navbar />
-
+        
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/car-detail" element={<CarDetail />}>
@@ -40,9 +42,10 @@ function App() {
     
         <Route path="/usememo" element={<UseMemo/>} />
         
-
+       <Route path="/Tailwind" element={<Tailwind />}></Route>
       </Routes>
     </Router>
+        
 
     </UserContext.Provider>
   );

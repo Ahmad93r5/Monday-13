@@ -11,8 +11,6 @@ console.log(cars)     // for checking values in console
 
   
 
-  
-
 
   return (
     <section >
